@@ -77,7 +77,7 @@ emailjs.sendForm(
 
 1. *Clone the repo:*
    bash
-   git clone https://github.com/Sourish-19/Axiom.git
+   git clone https://github.com/vishwash-v/Axiom.git
    cd Axiom
    
 
